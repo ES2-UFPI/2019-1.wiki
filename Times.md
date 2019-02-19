@@ -3,12 +3,12 @@
 # Times de Desenvolvimento. 
 ---
 ## Time_1
-#### Nome: 
-#### Lider: (login)
+#### Nome: 404
+#### Lider: [Ana Paula Mendes](https://github.com/anapauladsmendes)
 #### Membros:
-* nome(login)
-* nome(login)
-* nome(login)
+* [Gabriel Araujo](https://github.com/gabriel-arauj)
+* [Felipe Barros](https://github.com/felipebarroscaminha)
+* [Adailton Palhano](https://github.com/adailtonasp)
 
 ---
 ## Time_2
