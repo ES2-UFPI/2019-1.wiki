@@ -12,12 +12,12 @@
 
 ---
 ## Time_2
-#### Nome: 
-#### Lider: (login)
+#### Nome: Devloides
+#### Lider: [José Chaves Neto](https://github.com/netochaves)
 #### Membros:
-* nome(login)
-* nome(login)
-* nome(login)
+* [João Pedro Chaves de Lima](https://github.com/sosolidkk)
+* [Max Nícolas de Oliveira Lima](https://github.com/Mex978)
+* [Evandro Monte Barros Junior](https://github.com/mrvan04)
 
 ---
 ## Time_3
