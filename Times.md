@@ -21,12 +21,12 @@
 
 ---
 ## Time_3
-#### Nome: 
-#### Lider: (login)
+#### Nome: Comput3ir0s
+#### Lider: [Hilderlan da Silva Almeida] (https://github.com/Hilderlan)
 #### Membros:
-* nome(login)
-* nome(login)
-* nome(login)
+* Pedro Vitor Araujo Luz (https://github.com/pvitoraluz)
+* Mateus Tito Burnett (https://github.com/mateustito)
+* Lucas Vinicius Gomes de Brito (login)
 
 ---
 ## Time_4
