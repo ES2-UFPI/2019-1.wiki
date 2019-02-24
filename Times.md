@@ -40,7 +40,7 @@
 ---
 ## Time_5
 #### Nome: JJM
-#### Lider: [Joao Victor](https://github.com/VictorCampelo)
+#### Lider: [João Victor](https://github.com/VictorCampelo)
 #### Membros:
 * [Messias Henrique](https://github.com/messias-henrique)
 * [Jorge Luis](https://github.com/Jorgeluispinho)
