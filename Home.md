@@ -3,3 +3,5 @@
 Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para o desenvolvimento dos projetos da disciplinas. Documentações específicas de cada projeto deverão ser criadas nas respectivas wiki:
 
 [TODO]: adicionar links p/ as wikis dos sub-projetos 
+
+[Wiki - Team 404](https://github.com/ES2-UFPI/gerenciamento-do-time-404/wiki)
