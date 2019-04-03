@@ -7,3 +7,5 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 [Wiki - Team 404](https://github.com/ES2-UFPI/gerenciamento-do-time-404/wiki)
 
 [Wiki - Team Comput3iros](https://github.com/ES2-UFPI/Alo-periodo/wiki)
+
+[Wiki - Team JJM](https://github.com/ES2-UFPI/Equipac/wiki)
