@@ -4,7 +4,7 @@
 ---
 ## Time_1
 #### Nome: 404
-#### Lider: [Ana Paula Mendes](https://github.com/anapauladsmendes)
+#### Lider: [Ana Paula Mendes](https://github.com/anapaulamendes)
 #### Membros:
 * [Gabriel Araujo](https://github.com/gabriel-arauj)
 * [Felipe Barros](https://github.com/felipebarroscaminha)
