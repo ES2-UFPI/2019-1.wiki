@@ -9,3 +9,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 [Wiki - Team Comput3iros](https://github.com/ES2-UFPI/Alo-periodo/wiki)
 
 [Wiki - Team JJM](https://github.com/ES2-UFPI/Equipac/wiki)
+
+[Wiki - Team Devloides](https://github.com/ES2-UFPI/Unichat/wiki)
+
+[Wiki - Team Mavericks](https://github.com/ES2-UFPI/MySchedule/wiki)
