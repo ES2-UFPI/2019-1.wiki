@@ -31,9 +31,9 @@
 ---
 ## Time_4
 #### Nome: Mavericks
-#### Lider: [Gonçalo Amarante Ferreira Neto](https://github.com/goncaloneto13)
+#### Lider: [João Marcos Barbosa](https://github.com/joaomarcus13)
 #### Membros:
-* [João Marcos Barbosa](https://github.com/joaomarcus13)
+* [Gonçalo Amarante Ferreira Neto](https://github.com/goncaloneto13)
 * [Lucas Rodrigues da Silva Assis](https://github.com/marmitoTH)
 * [Guilherme Ferreira](https://github.com/guilhermePy)
 
