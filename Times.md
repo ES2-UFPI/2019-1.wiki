@@ -22,9 +22,9 @@
 ---
 ## Time_3
 #### Nome: Comput3iros
-#### Lider: [Mateus Tito Burnett](https://github.com/mateustito)
+#### Lider: [Pedro Vitor Araújo Luz](https://github.com/pvitoraluz)
 #### Membros:
-* [Pedro Vitor Araujo Luz](https://github.com/pvitoraluz)
+* [Mateus Tito Burnett](https://github.com/mateustito)
 * [Hilderlan da Silva Almeida](https://github.com/Hilderlan)
 * [Lucas Vinicius Gomes de Brito](login)
 
