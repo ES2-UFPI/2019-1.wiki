@@ -4,11 +4,12 @@
 ---
 ## Time_1
 #### Nome: 404
-#### Lider: [Felipe Barros](https://github.com/felipebarroscaminha)
+#### Lider: [Gabriel Araújo](https://github.com/gabriel-arauj)
 #### Membros:
 * [Gabriel Araujo](https://github.com/gabriel-arauj)
 * [Felipe Barros](https://github.com/felipebarroscaminha)
 * [Adailton Palhano](https://github.com/adailtonasp)
+* [Ana Paula](https://github.com/anapaulamendes)
 
 ---
 ## Time_2
