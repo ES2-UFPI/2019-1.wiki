@@ -14,11 +14,11 @@
 ---
 ## Time_2
 #### Nome: Devloides
-#### Lider: [João Pedro Chaves de Lima](https://github.com/sosolidkk)
+#### Lider: [Evandro Monte Barros Junior](https://github.com/mrvan04) 
 #### Membros:
 * [Max Nícolas de Oliveira Lima](https://github.com/Mex978)
 * [José Chaves Neto](https://github.com/netochaves)
-* [Evandro Monte Barros Junior](https://github.com/mrvan04)
+* [João Pedro Chaves de Lima](https://github.com/sosolidkk)
 
 ---
 ## Time_3
