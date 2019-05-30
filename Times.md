@@ -33,10 +33,10 @@
 ## Time_4
 #### Nome: Mavericks
 #### Lider: 
-#### Membros:[Lucas Rodrigues da Silva Assis](https://github.com/marmitoTH)
+#### Membros: [Guilherme Ferreira](https://github.com/guilhermePy)
 * [Gonçalo Amarante Ferreira Neto](https://github.com/goncaloneto13)
 * [João Marcos Barbosa](https://github.com/joaomarcus13)
-* [Guilherme Ferreira](https://github.com/guilhermePy)
+* [Lucas Rodrigues da Silva Assis](https://github.com/marmitoTH)
 
 ---
 ## Time_5
