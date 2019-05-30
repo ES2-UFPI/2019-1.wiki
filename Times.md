@@ -32,8 +32,8 @@
 ---
 ## Time_4
 #### Nome: Mavericks
-#### Lider: 
-#### Membros: [Guilherme Ferreira](https://github.com/guilhermePy)
+#### Lider: [Guilherme Ferreira](https://github.com/guilhermePy)
+#### Membros:
 * [Gonçalo Amarante Ferreira Neto](https://github.com/goncaloneto13)
 * [João Marcos Barbosa](https://github.com/joaomarcus13)
 * [Lucas Rodrigues da Silva Assis](https://github.com/marmitoTH)
